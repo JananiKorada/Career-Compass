@@ -1,0 +1,280 @@
+{
+  "quiz_questions": [
+    {
+      "id": 1,
+      "question": "Which domain-specific core activity sounds most satisfying to you?",
+      "options": {
+        "A": "Writing algorithmic code, developing websites, or managing digital brand campaigns.",
+        "B": "Enforcing law and order, managing public policy, or handling international diplomacy.",
+        "C": "Auditing balance sheets, ensuring fiscal compliance, or processing banking workflows.",
+        "D": "Diagnosing clinical patients, optimizing hospital systems, or designing custom diet plans."
+      },
+      "mapping": {
+        "A": "Software Engineer",
+        "B": "IAS Officer",
+        "C": "Chartered Accountant",
+        "D": "Doctor"
+      }
+    },
+    {
+      "id": 2,
+      "question": "How do you naturally prefer to evaluate and approach complex systems?",
+      "options": {
+        "A": "Translating user business workflows into technical specification documentation.",
+        "B": "Studying human behavioral traits, mental frameworks, and counseling individuals.",
+        "C": "Drafting commercial contracts, preparing litigation arguments, and analyzing statutory laws.",
+        "D": "Constructing blueprint models, structural designs, or styling apparel lines."
+      },
+      "mapping": {
+        "A": "Business Analyst",
+        "B": "Psychologist",
+        "C": "Lawyer",
+        "D": "Architecture"
+      }
+    },
+    {
+      "id": 3,
+      "question": "What primary operational environment makes you feel most energized?",
+      "options": {
+        "A": "An agile tech firm building consumer web applications and scaling platforms.",
+        "B": "A structured government administrative hub driving state welfare schemes.",
+        "C": "A high-stakes corporate boardroom structuring commercial growth pipelines.",
+        "D": "A modern clinic, physical fitness facility, or clinical administrative backend."
+      },
+      "mapping": {
+        "A": "Web Developer",
+        "B": "IPS Officer",
+        "C": "MBA Graduate",
+        "D": "Nutritionist"
+      }
+    },
+    {
+      "id": 4,
+      "question": "When looking at numbers, what target objective captures your focus?",
+      "options": {
+        "A": "Mining database structures with SQL to discover corporate intelligence trends.",
+        "B": "Collecting national customs revenues and mitigating cross-border financial tax evasion.",
+        "C": "Reviewing standard ledger entries, reconciling capital sheets, and retail accounts.",
+        "D": "Optimizing online marketing conversion rates, ROI metrics, and web traffic tracking."
+      },
+      "mapping": {
+        "A": "Data Analyst",
+        "B": "IRS Officer",
+        "C": "Bank Employee",
+        "D": "Digital marketing"
+      }
+    },
+    {
+      "id": 5,
+      "question": "Which administrative scale of public impact appeals to you the most?",
+      "options": {
+        "A": "Representing sovereign national interests abroad in foreign diplomatic embassies.",
+        "B": "Directly running local district administrative machineries and civil crisis setups.",
+        "C": "Overseeing operational workflows across specialized hospital grids and clinical units.",
+        "D": "Providing systemic support inside a structured legal court or counseling hub."
+      },
+      "mapping": {
+        "A": "IFS Officer",
+        "B": "IAS Officer",
+        "C": "Clinical Administrator",
+        "D": "Lawyer"
+      }
+    },
+    {
+      "id": 6,
+      "question": "When working in creative execution domains, what is your medium of choice?",
+      "options": {
+        "A": "Using digital web layouts, frontend codebases, and media assets.",
+        "B": "Sketching fabric designs, tracking trends, and assembling apparel collections.",
+        "C": "Drafting technical construction drafts, scale plans, and spatial layouts.",
+        "D": "Creating analytical dashboards, workflow process flows, and system roadmaps."
+      },
+      "mapping": {
+        "A": "Web Developer",
+        "B": "Fashion designer",
+        "C": "Architecture",
+        "D": "Business Analyst"
+      }
+    },
+    {
+      "id": 7,
+      "question": "What business leadership function matches your ideal day-to-day work style?",
+      "options": {
+        "A": "Formulating internal talent management schemes, workforce training, and HR models.",
+        "B": "Directing large operational distribution channels, marketing strategies, and finance.",
+        "C": "Advising enterprise boards on corporate taxation laws and financial auditing rules.",
+        "D": "Managing core operations, cash lines, and customer service desks at a financial branch."
+      },
+      "mapping": {
+        "A": "MBA Graduate",
+        "B": "MBA Graduate",
+        "C": "Chartered Accountant",
+        "D": "Bank Employee"
+      }
+    },
+    {
+      "id": 8,
+      "question": "If you were handed a major regional project budget, where would you invest it?",
+      "options": {
+        "A": "Upgrading safety networks, law enforcement systems, and security surveillance.",
+        "B": "Building modern structural complexes, sustainable high-rises, and urban layout grids.",
+        "C": "Funding public wellness initiatives, biochemical research, and medical centers.",
+        "D": "Deploying data storage structures, software systems, and data center grids."
+      },
+      "mapping": {
+        "A": "IPS Officer",
+        "B": "Architecture",
+        "C": "Doctor",
+        "D": "Data Analyst"
+      }
+    },
+    {
+      "id": 9,
+      "question": "Select the core textbook or research subject you would read for leisure:",
+      "options": {
+        "A": "Cognitive Psychology, counseling therapies, and mental health patterns.",
+        "B": "International Relations treaties, geopolitics, and global trade pacts.",
+        "C": "Syllabus on Income Tax codes, internal corporate audits, and accounting rules.",
+        "D": "Human metabolic profiles, programmatic dietetics, and preventive food science."
+      },
+      "mapping": {
+        "A": "Psychologist",
+        "B": "IFS Officer",
+        "C": "Chartered Accountant",
+        "D": "Nutritionist"
+      }
+    },
+    {
+      "id": 10,
+      "question": "What style of operational timeline suits your working patterns?",
+      "options": {
+        "A": "Dynamic digital tracking, working from anywhere via a laptop with continuous upskilling.",
+        "B": "Fixed, secure, formal office hours managing customer accounts or legal workflows.",
+        "C": "Unpredictable hours managing direct public safety issues or critical medical services.",
+        "D": "Structured corporate sprint delivery cycles tied to executive project goals."
+      },
+      "mapping": {
+        "A": "Software Engineer",
+        "B": "Bank Employee",
+        "C": "IPS Officer",
+        "D": "Business Analyst"
+      }
+    }
+  ],
+  "careers": {
+    "Software Engineer": {
+      "overview": "Designs, develops, and maintains complex digital systems and software applications.",
+      "skills": ["Data Structures & Algorithms", "System Architecture & Design", "Backend Development (Python/Java)", "Code Debugging & Optimization"],
+      "qualifications": "B.Tech/B.E in Computer Science, MCA, or certified software proficiency.",
+      "roadmap": ["Phase 1: Master core computer science logic & target programming syntax.", "Phase 2: Master advanced Data Structures & Algorithms (DSA).", "Phase 3: Build scalable server architectures and interactive projects.", "Phase 4: Complete mock technical screenings and systems interview simulations."]
+    },
+    "IAS Officer": {
+      "overview": "Manages public policy execution, handles district administration, and drives state programs.",
+      "skills": ["Public Administration & Governance", "Strategic Policy Analysis", "Crisis & Law-and-Order Management", "Executive Leadership & Ethics"],
+      "qualifications": "Bachelor's degree in any mainstream domain from a recognized university.",
+      "roadmap": ["Phase 1: Build comprehensive foundational humanities knowledge via standard NCERT manuals.", "Phase 2: Master advanced core reference guides (Indian Polity, Macroeconomics).", "Phase 3: Deep dive into global current affairs and practice structured analytical writing.", "Phase 4: Clear Prelims, Mains, and the final structural personality interview rounds."]
+    },
+    "IPS Officer": {
+      "overview": "Maintains local law enforcement systems, manages regional police assets, and ensures security.",
+      "skills": ["Law Enforcement Tactics", "Strategic Intelligence Operations", "Physical Endurance & Fitness", "Public Order Control"],
+      "qualifications": "Undergraduate degree followed by clearing national civil service processes.",
+      "roadmap": ["Phase 1: Study national penal systems, criminal law codes, and constitutional governance models.", "Phase 2: Clear civil service written tiers with optimized elective fields.", "Phase 3: Clear rigorous physical conditioning trials and fitness evaluations.", "Phase 4: Complete intensive operational tactical training at SVPNPA."]
+    },
+    "IFS Officer": {
+      "overview": "Represents sovereign interests internationally, manages diplomatic briefs, and guides foreign policy.",
+      "skills": ["International Relations", "Bilateral Diplomacy", "Strategic Negotiation", "Cross-Cultural Communication"],
+      "qualifications": "University level undergraduate degree with strong global affairs acumen.",
+      "roadmap": ["Phase 1: Complete comprehensive studies on global history, diplomacy, and international trade politics.", "Phase 2: Clear Civil Services selection stages with top tier merit rank status.", "Phase 3: Undergo specialized diplomatic protocol tracking at the Foreign Service Institute.", "Phase 4: Master an assigned compulsory foreign language target."]
+    },
+    "IRS Officer": {
+      "overview": "Administers national direct and indirect tax collections and counters financial non-compliance.",
+      "skills": ["Direct & Indirect Tax Laws", "Financial Auditing", "Forensic Investigation", "Macroeconomic Evaluation"],
+      "qualifications": "Graduation in Commerce, Law, Economics, or related fields preferred.",
+      "roadmap": ["Phase 1: Master national fiscal structures, public finance, and corporate taxation profiles.", "Phase 2: Secure qualifying score inside Civil Service entry checkpoints.", "Phase 3: Graduate from advanced fiscal and law enforcement training at NADT.", "Phase 4: Take charge of operational field revenue audits and asset reviews."]
+    },
+    "Data Analyst": {
+      "overview": "Transforms raw database inputs into actionable visual business intelligence trends.",
+      "skills": ["Structured Query Language (SQL)", "Python/R Data Analytics", "Data Visualization (Tableau/PowerBI)", "Applied Statistical Modeling"],
+      "qualifications": "Degree in Statistics, Applied Mathematics, Computer Science, or Economics.",
+      "roadmap": ["Phase 1: Excel at structured database queries and syntax processing via SQL.", "Phase 2: Leverage Python data science toolkits (Pandas, NumPy, Matplotlib).", "Phase 3: Develop automated corporate business intelligence reporting dashboards.", "Phase 4: Launch structured data analysis portfolios on public source tracking platforms."]
+    },
+    "Business Analyst": {
+      "overview": "Bridges corporate strategy and execution teams by converting business needs into technical designs.",
+      "skills": ["Requirements Engineering", "Agile & Scrum Frameworks", "Business Process Mapping", "UML & Flow Diagram Modeling"],
+      "qualifications": "BBA, B.Tech, or specialized technical business domain certification.",
+      "roadmap": ["Phase 1: Master requirement lifecycle tracking systems and corporate flow mapping.", "Phase 2: Study Agile, Scrum, and complex Product Lifecycle management models.", "Phase 3: Learn prototyping tools, wireframe structural setups, and user story generation.", "Phase 4: Clear standard entry-level international business analysis certifications."]
+    },
+    "MBA Graduate": {
+      "overview": "Coordinates corporate resources and capital setups to optimize enterprise productivity.",
+      "skills": ["Human Resource Strategy", "Corporate Financial Literacy", "Brand Management & Marketing", "Operational Logistics Execution"],
+      "qualifications": "Undergraduate degree followed by matching performance scores on CAT/GMAT entries.",
+      "roadmap": ["Phase 1: Pass national/international business management entry examinations.", "Phase 2: Solidify baseline understanding across multi-department corporate domains in Year 1.", "Phase 3: Select a core vertical specialization (Human Resources, Finance, or Marketing).", "Phase 4: Execute corporate summer placements and pass campus placement hiring grids."]
+    },
+    "Chartered Accountant": {
+      "overview": "Provides authorized corporate balance verification, taxation oversight, and fiscal audits.",
+      "skills": ["Advanced Financial Accounting", "Statutory Auditing Protocols", "Corporate Taxation Strategies", "Corporate Risk Assessment"],
+      "qualifications": "Pass the sequential verification assessments provided by the ICAI board.",
+      "roadmap": ["Phase 1: Complete and pass the entry tier CA Foundation checkpoint.", "Phase 2: Finalize Intermediate accounting, financial management, and statutory tax models.", "Phase 3: Complete 2-3 years of mandatory professional articleship within an active practice.", "Phase 4: Pass advanced final testing boards to register authorized practicing credentials."]
+    },
+    "Doctor": {
+      "overview": "Provides clinical diagnoses, surgical operations, and medical healthcare interventions.",
+      "skills": ["Clinical Pathological Diagnosis", "Surgical Precision Operations", "Pharmacological Treatment Knowledge", "Patient Care & Empathy"],
+      "qualifications": "MBBS followed by MD/MS credentials recognized by medical regulatory boards.",
+      "roadmap": ["Phase 1: Clear competitive national pre-medical qualification parameters (like NEET).", "Phase 2: Secure the undergraduate medical degree track (MBBS) coursework.", "Phase 3: Complete rotating clinical hospital residency internships.", "Phase 4: Complete advanced postgraduate residency specialty matching blocks."]
+    },
+    "Fashion designer": {
+      "overview": "Conceptualizes visual styling patterns, manages material textiles, and designs apparel collections.",
+      "skills": ["Textile & Material Science", "Visual Sketching & Illustration", "Garment Pattern Construction", "Global Trend Forecasting"],
+      "qualifications": "Bachelor's level track in Fashion Design or Apparel Technology.",
+      "roadmap": ["Phase 1: Learn foundational drawing, color theory, and global history of apparel design.", "Phase 2: Master garment cutting, industrial sewing engineering, and textile chemistry.", "Phase 3: Build a comprehensive production portfolio showcasing conceptual looks.", "Phase 4: Secure brand apparel house assistantships or launch independent lines."]
+    },
+    "Architecture": {
+      "overview": "Plans physical structure designs, spatial arrangements, and manages construction outlines.",
+      "skills": ["CAD & 3D Drafting (AutoCAD/Revit)", "Structural Engineering Physics", "Spatial & Urban Design Planning", "Building Codes & Regulatory Laws"],
+      "qualifications": "Bachelor of Architecture (B.Arch) certified by professional licensing boards.",
+      "roadmap": ["Phase 1: Master basic design geometry, architectural drawing, and structural mathematics.", "Phase 2: Gain complete fluency in automated engineering design programs (AutoCAD, Revit).", "Phase 3: Complete comprehensive studio design assignments and professional internships.", "Phase 4: Pass board regulatory checks to obtain professional practicing credentials."]
+    },
+    "Bank Employee": {
+      "overview": "Executes standard retail banking transactions, handles cash accounts, and advises on loans.",
+      "skills": ["Retail Banking Operations", "Baseline Commerce Accounting", "Customer Relationship Management", "Financial Product Literacy"],
+      "qualifications": "Undergraduate qualification with matching rankings on specific bank exams (e.g., IBPS).",
+      "roadmap": ["Phase 1: Learn core concepts of commerce, retail banking operations, and quantitative arithmetic.", "Phase 2: Pass nationalized competitive or private sector banking entry examinations.", "Phase 3: Complete localized banking software workspace system protocols.", "Phase 4: Progress from initial assistant probationary status into regular management columns."]
+    },
+    "Web Developer": {
+      "overview": "Writes optimized web code to construct frontend user interfaces and backend server engines.",
+      "skills": ["Frontend Engineering (HTML/CSS/JS)", "Modern Libraries (React/Vue)", "Backend Engines (Node.js/Express)", "Database & API Integration"],
+      "qualifications": "Technical training backgrounds or verifiable digital project tracking records.",
+      "roadmap": ["Phase 1: Gain proficiency in core web standards (HTML5, CSS3, JavaScript modern specifications).", "Phase 2: Learn modular component development frameworks (such as React or Next.js).", "Phase 3: Build out backend database configurations using Node.js and REST architectures.", "Phase 4: Deploy dynamic responsive applications onto public web hosting cloud nodes."]
+    },
+    "Nutritionist": {
+      "overview": "Analyzes physiological nutritional needs and curates specific dietary lifestyle protocols.",
+      "skills": ["Clinical Dietetics & Nutrition", "Human Metabolic Pathways", "Nutritional Biochemistry", "Behavioral Dietary Counseling"],
+      "qualifications": "Bachelor's or Master's track in Clinical Nutrition, Dietetics, or Biochemistry.",
+      "roadmap": ["Phase 1: Study foundational organic chemistry, human anatomy, and nutritional science.", "Phase 2: Conduct supervised laboratory trials mapping human caloric processing loops.", "Phase 3: Complete clinical dietitian internship placements within active hospital units.", "Phase 4: Clear statutory licensing criteria to operate as a certified clinical dietary planner."]
+    },
+    "Lawyer": {
+      "overview": "Offers legal counsel, analyzes statutory precedents, and represents clients in courts.",
+      "skills": ["Legal Advocacy & Argumentation", "Statutory Precedent Analysis", "Legal Drafting & Conveyancing", "Courtroom Cross-Examination"],
+      "qualifications": "LL.B or Integrated BA-LL.B credentials followed by passing state bar examinations.",
+      "roadmap": ["Phase 1: Secure formal admission parameters into accredited legal law programs.", "Phase 2: Deep dive into constitutional, corporate, civil, and criminal statutes.", "Phase 3: Participate in active mock moot courts and professional legal clinic clerkships.", "Phase 4: Clear the formal Bar Examination to register authorized legal advocate status."]
+    },
+    "Clinical Administrator": {
+      "overview": "Directs daily facility operations, regulatory alignments, and personnel budgets inside hospitals.",
+      "skills": ["Healthcare Operations Management", "Medical Facility Budgeting", "Healthcare Compliance & Laws", "Staff & Shift Scheduling"],
+      "qualifications": "Degree in Health Administration, Public Health, or Business Administration.",
+      "roadmap": ["Phase 1: Study global healthcare policies, institutional finance, and personnel management.", "Phase 2: Gain baseline experience managing office tracks within active medical environments.", "Phase 3: Specialize via advanced healthcare administration degrees (MHA).", "Phase 4: Manage facility scaling operations, scheduling grids, and quality control checklists."]
+    },
+    "Psychologist": {
+      "overview": "Evaluates psychological processing loops, emotional disorders, and conducts therapy sessions.",
+      "skills": ["Therapeutic Counseling Models", "Behavioral Diagnostics & Assessment", "Active Listening & Empathy", "Psychological Research Methods"],
+      "qualifications": "Master's or Ph.D. level tracking in Clinical or Counseling Psychology.",
+      "roadmap": ["Phase 1: Graduate with an undergraduate focus on general psychological science parameters.", "Phase 2: Choose a clinical path specialization during graduate university studies.", "Phase 3: Accumulate supervised practical clinical therapy interaction hours.", "Phase 4: Secure professional licensing board registration parameters to practice independently."]
+    },
+    "Digital marketing": {
+      "overview": "Optimizes user conversion channels, runs advertising models, and coordinates brand messaging campaigns.",
+      "skills": ["Search Engine Optimization (SEO)", "Pay-Per-Click Management (Google Ads)", "Data Conversion Analytics", "Social Media Campaign ROI"],
+      "qualifications": "Domain certification tracking matching functional marketing project results.",
+      "roadmap": ["Phase 1: Learn consumer psychology, ad asset design basics, and web mechanics.", "Phase 2: Gain formal certificates in ad delivery, tracking pixels, and conversion engines.", "Phase 3: Manage live micro-budgets to run real digital testing ad campaigns.", "Phase 4: Synthesize multidimensional traffic data reports to present to brand leadership teams."]
+    }
+  }
+}
